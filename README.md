@@ -177,8 +177,9 @@ Publish the website in the LocalHost.
 
 
 ## OUTPUT:
-pradeep/masapp/static/image.png
-pradeep/masapp/static/image-1.png
+
+![alt text](pradeep/masapp/static/image.png)
+![alt text](pradeep/masapp/static/image-1.png)
 
 ## RESULT:
 The project for responsive web design in creating a clone of dribble.com is completed successfully.
