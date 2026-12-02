@@ -178,7 +178,8 @@ Publish the website in the LocalHost.
 
 ## OUTPUT:
 
-![alt text](image.png)
-![alt text](image-1.png)
+image.png
+image-1.png
+
 ## RESULT:
 The project for responsive web design in creating a clone of dribble.com is completed successfully.
